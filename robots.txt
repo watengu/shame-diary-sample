@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://watengu.github.io/shame-diary-sample/sitemap.xml
