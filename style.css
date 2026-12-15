@@ -405,3 +405,56 @@ footer.site-foot a { color: #c2185b; }
   background: #fafafa;
 }
 .guide-box .guide-title { font-weight: bold; margin: 0 0 6px; font-size: 14px; }
+
+/* 玄関LP化（プレビュー 2026-11-29） */
+.hero { margin: 0; }
+.hero img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.hero-promise {
+  background: #c2185b;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 9px 10px;
+  line-height: 1.5;
+}
+.photo-note { font-size: 11px; color: #999; text-align: center; margin: 6px 10px 0; }
+.section-photo { margin: 14px 10px 0; }
+.section-photo img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 22%;
+}
+.section-photo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 14px 10px 0;
+}
+.section-photo-row img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.chapter-list a { display: flex; gap: 10px; align-items: flex-start; }
+.chapter-list img.ch-thumb {
+  width: 84px;
+  height: 84px;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: 6px;
+  flex: none;
+}
+.chapter-list .ch-text { display: block; }
